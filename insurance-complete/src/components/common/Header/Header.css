@@ -1,0 +1,77 @@
+/* Header Container */
+.app-header {
+    position: fixed;
+    top: 0;
+    left: 280px;
+    /* Align with sidebar width */
+    right: 0;
+    height: 70px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    transition: left 0.3s ease;
+}
+
+/* Header Content */
+.header-content {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 10px 1.5rem;
+    margin-left: 8.5cm;
+}
+
+/* Header Title */
+.header-title {
+    display: flex;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #212529;
+    padding-left: 160px;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .app-header {
+        left: 0;
+        padding: 0 1rem;
+    }
+
+    .header-title {
+        font-size: 1.25rem;
+    }
+
+    .header-content {
+        padding: 0 1rem;
+    }
+}
+
+/* Header variants */
+.app-header.header-primary {
+    background-color: #0d6efd;
+    border-bottom-color: #0a58ca;
+}
+
+.app-header.header-primary .header-title {
+    color: #ffffff;
+}
+
+.app-header.header-dark {
+    background-color: #212529;
+    border-bottom-color: #495057;
+}
+
+.app-header.header-dark .header-title {
+    color: #ffffff;
+}
+
+/* Additional styling options */
+.header-title.text-gradient {
+    background: linear-gradient(45deg, #0d6efd, #6f42c1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

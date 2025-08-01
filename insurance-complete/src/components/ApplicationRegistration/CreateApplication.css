@@ -1,0 +1,32 @@
+.create-application {
+  width: 80vw;
+  min-height: 100%;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide form on small screens, show only message */
+.desktop-form {
+  display: block;
+}
+
+.mobile-warning {
+  display: none;
+  padding: 20px;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+/* Responsive media query for devices smaller than 992px (Bootstrap's md breakpoint) */
+@media (max-width: 991px) {
+  .desktop-form {
+    display: none;
+  }
+
+  .mobile-warning {
+    display: block;
+  }
+}

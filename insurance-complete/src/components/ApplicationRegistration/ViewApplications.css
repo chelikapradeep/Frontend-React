@@ -1,0 +1,60 @@
+.view-applications-wrapper {
+  width: 80vw;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.view-applications {
+  width: 100%;
+  max-width: 100%;
+  padding: 20px 30px;
+  background: #fff;
+  box-sizing: border-box;
+  overflow-x: auto;
+  height: 100%;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.view-applications table {
+  width: 100%;
+  border-collapse: collapse;
+  word-break: break-word;
+}
+
+.view-applications table th,
+.view-applications table td {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  /* Center horizontally */
+  vertical-align: middle;
+  /* Center vertically */
+}
+
+/* Responsive desktop-only behavior */
+.desktop-only {
+  display: block;
+}
+
+.mobile-warning {
+  display: none;
+  padding: 20px;
+  font-size: 1.2rem;
+  color: #888;
+  text-align: center;
+}
+
+@media (max-width: 991px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-warning {
+    display: block;
+  }
+}

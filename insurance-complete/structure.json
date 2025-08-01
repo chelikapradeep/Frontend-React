@@ -1,0 +1,384 @@
+{
+  "path": ".",
+  "name": ".",
+  "type": "directory",
+  "children": [
+    {
+      "path": ".gitignore",
+      "name": ".gitignore",
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "type": "file"
+    },
+    {
+      "path": "eslint.config.js",
+      "name": "eslint.config.js",
+      "type": "file"
+    },
+    {
+      "path": "gen.cjs",
+      "name": "gen.cjs",
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "name": "index.html",
+      "type": "file"
+    },
+    {
+      "path": "package-lock.json",
+      "name": "package-lock.json",
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "name": "package.json",
+      "type": "file"
+    },
+    {
+      "path": "postcss.config.cjs",
+      "name": "postcss.config.cjs",
+      "type": "file"
+    },
+    {
+      "path": "public",
+      "name": "public",
+      "type": "directory",
+      "children": [
+        {
+          "path": "public/favicon.png",
+          "name": "favicon.png",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "path": "src",
+      "name": "src",
+      "type": "directory",
+      "children": [
+        {
+          "path": "src/App.css",
+          "name": "App.css",
+          "type": "file"
+        },
+        {
+          "path": "src/App.jsx",
+          "name": "App.jsx",
+          "type": "file"
+        },
+        {
+          "path": "src/assets",
+          "name": "assets",
+          "type": "directory",
+          "children": [
+            {
+              "path": "src/assets/fonts",
+              "name": "fonts",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "path": "src/assets/icons",
+              "name": "icons",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "path": "src/assets/images",
+              "name": "images",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "path": "src/assets/react.svg",
+              "name": "react.svg",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "path": "src/components",
+          "name": "components",
+          "type": "directory",
+          "children": [
+            {
+              "path": "src/components/Admin",
+              "name": "Admin",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/Admin/CreateAccount.css",
+                  "name": "CreateAccount.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Admin/CreateAccount.jsx",
+                  "name": "CreateAccount.jsx",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Admin/CreatePlan.jsx",
+                  "name": "CreatePlan.jsx",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Admin/ViewAccounts.jsx",
+                  "name": "ViewAccounts.jsx",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Admin/ViewPlans.jsx",
+                  "name": "ViewPlans.jsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "path": "src/components/ApplicationRegistration",
+              "name": "ApplicationRegistration",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/ApplicationRegistration/CreateApplication.css",
+                  "name": "CreateApplication.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/ApplicationRegistration/CreateApplication.jsx",
+                  "name": "CreateApplication.jsx",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/ApplicationRegistration/ViewApplications.css",
+                  "name": "ViewApplications.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/ApplicationRegistration/ViewApplications.jsx",
+                  "name": "ViewApplications.jsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "path": "src/components/BenefitIssuance",
+              "name": "BenefitIssuance",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "path": "src/components/Correspondence",
+              "name": "Correspondence",
+              "type": "directory",
+              "children": []
+            },
+            {
+              "path": "src/components/Dashboard",
+              "name": "Dashboard",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/Dashboard/Dashboard.css",
+                  "name": "Dashboard.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Dashboard/Dashboard.jsx",
+                  "name": "Dashboard.jsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "path": "src/components/DataCollection",
+              "name": "DataCollection",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/DataCollection/DataCollection.css",
+                  "name": "DataCollection.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/DataCollection/DataCollectionApp.jsx",
+                  "name": "DataCollectionApp.jsx",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/DataCollection/components",
+                  "name": "components",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "path": "src/components/DataCollection/components/CreateCase.jsx",
+                      "name": "CreateCase.jsx",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/DataCollection/components/EducationDetails.jsx",
+                      "name": "EducationDetails.jsx",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/DataCollection/components/IncomeDetails.jsx",
+                      "name": "IncomeDetails.jsx",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/DataCollection/components/KidsDetails.jsx",
+                      "name": "KidsDetails.jsx",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/DataCollection/components/PlanSelection.jsx",
+                      "name": "PlanSelection.jsx",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/DataCollection/components/SummaryScreen.jsx",
+                      "name": "SummaryScreen.jsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "path": "src/components/EligibilityDetermination",
+              "name": "EligibilityDetermination",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/EligibilityDetermination/EligibilityDetermination.css",
+                  "name": "EligibilityDetermination.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/EligibilityDetermination/EligibilityDetermination.jsx",
+                  "name": "EligibilityDetermination.jsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "path": "src/components/Reports",
+              "name": "Reports",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/Reports/Reports.css",
+                  "name": "Reports.css",
+                  "type": "file"
+                },
+                {
+                  "path": "src/components/Reports/Reports.jsx",
+                  "name": "Reports.jsx",
+                  "type": "file"
+                }
+              ]
+            },
+            {
+              "path": "src/components/common",
+              "name": "common",
+              "type": "directory",
+              "children": [
+                {
+                  "path": "src/components/common/Header",
+                  "name": "Header",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "path": "src/components/common/Header/Header.css",
+                      "name": "Header.css",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/common/Header/Header.jsx",
+                      "name": "Header.jsx",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "path": "src/components/common/Layout",
+                  "name": "Layout",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "path": "src/components/common/Layout/Layout.css",
+                      "name": "Layout.css",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/common/Layout/Layout.jsx",
+                      "name": "Layout.jsx",
+                      "type": "file"
+                    }
+                  ]
+                },
+                {
+                  "path": "src/components/common/Sidebar",
+                  "name": "Sidebar",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "path": "src/components/common/Sidebar/Sidebar.css",
+                      "name": "Sidebar.css",
+                      "type": "file"
+                    },
+                    {
+                      "path": "src/components/common/Sidebar/Sidebar.jsx",
+                      "name": "Sidebar.jsx",
+                      "type": "file"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "src/index.css",
+          "name": "index.css",
+          "type": "file"
+        },
+        {
+          "path": "src/main.jsx",
+          "name": "main.jsx",
+          "type": "file"
+        },
+        {
+          "path": "src/routes",
+          "name": "routes",
+          "type": "directory",
+          "children": [
+            {
+              "path": "src/routes/AppRouter.jsx",
+              "name": "AppRouter.jsx",
+              "type": "file"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "structure.json",
+      "name": "structure.json",
+      "type": "file"
+    },
+    {
+      "path": "tailwind.config.cjs",
+      "name": "tailwind.config.cjs",
+      "type": "file"
+    },
+    {
+      "path": "vite.config.js",
+      "name": "vite.config.js",
+      "type": "file"
+    }
+  ]
+}

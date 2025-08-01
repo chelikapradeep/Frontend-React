@@ -1,0 +1,316 @@
+/* Admin Components Custom Styles */
+
+/* Force desktop view */
+body {
+  min-width: 1200px;
+  overflow-x: auto;
+  color: #212529;
+}
+
+/* Button text visibility fixes */
+.btn {
+  color: #fff !important;
+}
+
+.btn-primary {
+  background-color: #6c5ce7;
+  border-color: #6c5ce7;
+  color: #fff !important;
+}
+
+.btn-primary:hover {
+  background-color: #5a4fcf;
+  border-color: #5a4fcf;
+  color: #fff !important;
+}
+
+.btn-primary:focus,
+.btn-primary.focus {
+  box-shadow: 0 0 0 0.2rem rgba(108, 92, 231, 0.25);
+  color: #fff !important;
+}
+
+.btn-danger {
+  color: #fff !important;
+}
+
+.btn-danger:hover {
+  color: #fff !important;
+}
+
+.btn-success {
+  color: #fff !important;
+}
+
+.btn-success:hover {
+  color: #fff !important;
+}
+
+/* Table styling */
+.table {
+  font-size: 14px;
+  color: #212529;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+  color: #495057 !important;
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle;
+  white-space: nowrap;
+  color: #212529 !important;
+}
+
+/* Cursor pointer for sortable headers */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.cursor-pointer:hover {
+  background-color: #e9ecef !important;
+}
+
+/* Action buttons in table */
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.2rem;
+}
+
+/* Icon and text spacing in buttons */
+.btn svg {
+  margin-right: 0.25rem;
+}
+
+/* Form styling */
+.form-control:focus,
+.form-select:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 0.2rem rgba(108, 92, 231, 0.25);
+}
+
+.form-control, .form-select {
+  color: #212529 !important;
+}
+
+.form-control::placeholder {
+  color: #6c757d !important;
+}
+
+/* Form labels */
+.form-label, label {
+  color: #212529 !important;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+/* Card styling */
+.card {
+  border-radius: 0.5rem;
+}
+
+.card-header {
+  border-radius: 0.5rem 0.5rem 0 0 !important;
+}
+
+.card-body {
+  color: #212529;
+}
+
+.text-dark {
+  color: #212529 !important;
+}
+
+/* Search input styling */
+.form-control-sm {
+  border-radius: 0.25rem;
+}
+
+/* Pagination styling */
+.page-link {
+  color: #6c5ce7 !important;
+}
+
+.page-item.active .page-link {
+  background-color: #6c5ce7;
+  border-color: #6c5ce7;
+  color: #fff !important;
+}
+
+.page-link:hover {
+  color: #5a4fcf;
+  background-color: #e9ecef;
+  border-color: #dee2e6;
+}
+
+/* Alert styling */
+.alert {
+  border-radius: 0.5rem;
+  border: none;
+  color: #212529;
+}
+
+.alert-success {
+  color: #0f5132 !important;
+}
+
+.alert-danger {
+  color: #842029 !important;
+}
+
+/* Icon spacing */
+.fas {
+  font-size: 14px;
+}
+
+/* Table hover effects */
+.table-hover tbody tr:hover {
+  background-color: rgba(108, 92, 231, 0.05);
+}
+
+/* Responsive table container */
+.table-responsive {
+  border-radius: 0.5rem;
+}
+
+/* Loading spinner */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Status indicators */
+.badge {
+  font-size: 0.75em;
+}
+
+/* Custom dropdown for entries per page */
+.form-select {
+  background-size: 12px;
+}
+
+.form-select option {
+  padding: 0.5rem;
+  color: #212529;
+}
+
+/* Ensure minimum width for desktop view */
+.container-fluid {
+  min-width: 1200px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Shadow effects */
+.shadow-sm {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+/* Text colors */
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* Button groups in table actions */
+.btn + .btn {
+  margin-left: 0.25rem;
+}
+
+/* Form row spacing */
+.row.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+/* Date input styling */
+input[type="date"] {
+  position: relative;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+/* Table action buttons alignment */
+.table td .btn {
+  margin: 0 0.125rem;
+}
+
+/* Button focus states */
+.btn:focus, .btn:active {
+  color: #fff !important;
+}
+
+/* Disabled button text */
+.btn:disabled {
+  color: #6c757d !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1199px) {
+  body {
+    min-width: 1200px;
+  }
+  
+  .container-fluid {
+    min-width: 1200px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .btn,
+  .pagination,
+  .form-control,
+  .form-select {
+    display: none !important;
+  }
+}
+/* Action button sizing fixes */
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: auto;
+  width: auto;
+  height: auto;
+}
+
+/* Icon-only buttons */
+.btn-icon-only {
+  padding: 0.375rem;
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-icon-only svg {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Table action buttons specific styling */
+.table td .btn {
+  margin: 0 0.125rem;
+  padding: 0.375rem;
+  min-width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.table td .btn svg {
+  margin: 0;
+  font-size: 14px;
+}
+  
